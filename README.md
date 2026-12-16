@@ -23,5 +23,5 @@ You will also have to change the ursp address in the blocks UHD:USRP Source and 
 
 ## Implementation Videos
 
-- [Watch Video IRS Coverage](Video1.mp4)
-- [Watch Video Coverage without IRS](Video2.mp4)
+- [Watch Video IRS Coverage](https://alvpr.github.io/noma/Video1.mp4)
+- [Watch Video Coverage without IRS](https://alvpr.github.io/noma/Video2.mp4)
