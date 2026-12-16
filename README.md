@@ -19,3 +19,8 @@ Mind that the GNU Radio version is 3.9. Nevertheless, the only blocks needed are
 You will also have to change the ursp address in the blocks UHD:USRP Source and UHD:USRP Sink to match the address of your hardware.
 
 
+
+## Implementation Videos
+
+- [Watch implementation video 1](Video1.mp4)
+- [Watch implementation video 2](Video2.mp4)
