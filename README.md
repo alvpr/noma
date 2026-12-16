@@ -5,6 +5,7 @@ This repository contains the software-defined radio (SDR) prototype implementati
 
 The paper is open access and available here: [https://ieeexplore.ieee.org/document/11816459](https://ieeexplore.ieee.org/document/11164816)
 
+Part of this work was presented at IEEE 2025 19th European Conference on Antennas and Propagation (EuCAP), Stockholm, Sweden, 30 March 2025 - 04 April 2025.
 
 ![GNU Radio flowgraph for the two-user NOMA receiver](image.png)
 
@@ -22,5 +23,5 @@ You will also have to change the ursp address in the blocks UHD:USRP Source and 
 
 ## Implementation Videos
 
-- [Watch implementation video 1](Video1.mp4)
-- [Watch implementation video 2](Video2.mp4)
+- [Watch Video IRS Coverage](Video1.mp4)
+- [Watch Video Coverage without IRS](Video2.mp4)
