@@ -6,7 +6,7 @@ This repository contains the software-defined radio (SDR) prototype implementati
 The paper is open access and available here: [https://ieeexplore.ieee.org/document/11816459](https://ieeexplore.ieee.org/document/11164816)
 
 
-![Alt text](image.png)
+![GNU Radio flowgraph for the two-user NOMA receiver](image.png)
 
 
 ## Getting Started
