@@ -1,10 +1,13 @@
 # A Practical Implementation of mmWave NOMA With IRS-Aided Indoor Coverage Extension
  
+## Please cite this paper
 
 This repository contains the software-defined radio (SDR) prototype implementation code for the paper: Á. Pendás-Recondo et al., "A Practical Implementation of mmWave NOMA With IRS-Aided Indoor Coverage Extension," in IEEE Transactions on Communications, vol. 73, no. 12, pp. 13741-13757, Dec. 2025, doi: 10.1109/TCOMM.2025.3610214.
 
 The paper is open access and available here: [https://ieeexplore.ieee.org/document/11816459](https://ieeexplore.ieee.org/document/11164816)
 
+> Á. Pendás-Recondo et al., "A Practical Implementation of mmWave NOMA With IRS-Aided Indoor Coverage Extension," in *IEEE Transactions on Communications*, vol. 73, no. 12, pp. 13741-13757, Dec. 2025, doi: DOI [10.1109/TCOMM.2025.3610214](https://doi.org/10.1109/TCOMM.2025.3610214).
+> 
 Part of this work was presented at IEEE 2025 19th European Conference on Antennas and Propagation (EuCAP), Stockholm, Sweden, 30 March 2025 - 04 April 2025.
 
 ![GNU Radio flowgraph for the two-user NOMA receiver](image.png)
